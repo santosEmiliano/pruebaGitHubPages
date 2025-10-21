@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Plataforma de Cursos | Inicio</title> <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+  <a href="index.html" class="nav-logo">CursosOnline</a> <a href="index.html" class="nav-link">Inicio</a> <a href="about.html" class="nav-link">Nosotros</a> </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Iniciar Sesión"> <span class="login-icon">🔒</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h1>Bienvenido a CursosOnline</h1> <p>Accede a tu cuenta para ver todos tus cursos y continuar tu aprendizaje.</p> </section>
+    
+  </main>
+
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Iniciar Sesión</h2>
+      <form id="formLogin">
+        <input type="text" id="login" placeholder="Email" required> <input type="password" id="password" placeholder="Contraseña" required>
+        <button type="submit">Acceder</button> </form>
+    </div>
+  </div>
+
+  <footer>
+    <h2>Emiliano Alejandro Santos González --> 495264 <br> 21 / Octubre / 2025</h2>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script src="app.js"></script>
+  
+</body>
+</html>
